@@ -7,6 +7,7 @@ Featured Projects
 - Stroke Assessment Using Vision Foundation Models: MSc thesis exploring clinically aligned ASPECTS prediction on non-contrast CT scans.
 - Foundation Model Fine-Tuning: DINOv3, Vision Transformers, LoRA and DPT-based segmentation.
 - Custom Loss Function Development: Clinically aligned optimisation, model benchmarking and experimental validation.
+View full implementation --> (https://github.com/Hibaa-maxx/FM_segment_med)
 
 🗣️ Natural Language Processing (NLP)
 - Natural Language Processing & Generative AI
